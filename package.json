@@ -1,0 +1,23 @@
+{
+  "name": "ren-yamanashi",
+  "private": true,
+  "description": "Profile README generator",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.ts",
+    "preview": "node scripts/preview.ts",
+    "check": "vp check"
+  },
+  "dependencies": {
+    "opentype.js": "1.3.4",
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.41.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/opentype.js": "^1.3.10",
+    "@voidzero-dev/vite-plus-core": "^8.4.4001",
+    "vite-plus": "^1.11.1"
+  },
+  "packageManager": "pnpm@12.30.1"
+}

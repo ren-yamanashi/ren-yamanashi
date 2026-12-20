@@ -1,0 +1,47 @@
+{
+  "login": "ren-yamanashi",
+  "hero": {
+    "name": "Ren Yamanashi",
+    "role": "Software Engineer",
+    "location": "Tokyo, Japan",
+    "interests": ["RDBMS", "Data Modeling", "AWS CDK"]
+  },
+  "projects": [
+    {
+      "repo": "awscdk-lint",
+      "name": "awscdk-lint",
+      "category": "AWS CDK",
+      "featured": true,
+      "description": "Oxlint and ESLint plugins with theory based rules for the AWS CDK to help you write readable, maintainable, and reusable code.",
+      "npm": ["eslint-plugin-awscdk", "oxlint-plugin-awscdk"]
+    },
+    {
+      "repo": "minesql",
+      "name": "MineSQL",
+      "category": "RDBMS",
+      "description": "A simple RDB inspired by MySQL. It implements the MySQL protocol, so you can connect using the MySQL client."
+    }
+  ],
+  "talks": [
+    {
+      "event": "TSKaigi 2025",
+      "date": "2025-05-24",
+      "title": "Introduction to Writing Custom ESLint Rules with the TypeScript Type System",
+      "subtitle": "Building coding conventions for your own domain",
+      "language": "Japanese",
+      "slides": "https://ren-yamanashi.github.io/2025-05-24_ts_kaigi/"
+    },
+    {
+      "event": "JAWS-UG Tokyo IaC Night",
+      "date": "2025-03-13",
+      "title": "AWS CDK Theories and Best Practices for Better Maintainability",
+      "language": "Japanese",
+      "slides": "https://speakerdeck.com/yamanashi_ren01/bao-shou-xing-wogao-meru-aws-cdk-noseoribesutopurakuteisu"
+    }
+  ],
+  "links": [
+    { "name": "X", "url": "https://x.com/ren_yamanashi", "icon": "x" },
+    { "name": "Zenn", "url": "https://zenn.dev/yamaren", "icon": "zenn" },
+    { "name": "dev.to", "url": "https://dev.to/ren-yamanashi", "icon": "devdotto" }
+  ]
+}
